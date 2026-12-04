@@ -54,5 +54,5 @@ var posed = adaptive.AdaptToMesh(new[] { handles[0].Position, new Vector3(0.2f, 
 
 ## Support
 
-Pre-release (`2026.1.*` on GitHub Packages). Planar XZ uses `Vector3` with Y = 0. Observer cameras live in `Novolis.Simulation.View`.
+Pre-release (`2027.0.*` on GitHub Packages). Planar XZ uses `Vector3` with Y = 0. Observer cameras live in `Novolis.Simulation.View`.
 

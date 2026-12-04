@@ -10,7 +10,7 @@ dotnet add package Novolis.Math.Topology
 dotnet add package Novolis.Math.Geometry
 ```
 
-Restore from GitHub Packages (`2026.1.*`) per [novolis-governance package policy](https://github.com/Novolis-Platform/novolis-governance/blob/main/docs/package-policy.md).
+Restore from GitHub Packages (`2027.0.*`) per [novolis-governance package policy](https://github.com/Novolis-Platform/novolis-governance/blob/main/docs/package-policy.md).
 
 ## Packages
 

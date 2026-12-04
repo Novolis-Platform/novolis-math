@@ -1,6 +1,6 @@
 # Release
 
-Packages publish as `Novolis.Math.*` on GitHub Packages under the `2026.1.*` line.
+Packages publish as `Novolis.Math.*` on GitHub Packages under the `2027.0.*` line.
 
 ## Policy
 
@@ -17,4 +17,4 @@ pwsh -File ../novolis-governance/scripts/verify-nuget-only.ps1
 
 ## Versioning
 
-Bump package versions in the repo `Directory.Packages.props` / project files per governance; consumers pin `2026.1.*` from GPR.
+Bump package versions in the repo `Directory.Packages.props` / project files per governance; consumers pin `2027.0.*` from GPR.

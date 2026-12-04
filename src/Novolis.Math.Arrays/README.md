@@ -43,5 +43,5 @@ chunk.Set(1, 2, 3, blockId: 5);
 
 ## Support
 
-Pre-release (`2026.1.*` on GitHub Packages). No simulation time or camera APIs — those live in Physics and Simulation.
+Pre-release (`2027.0.*` on GitHub Packages). No simulation time or camera APIs — those live in Physics and Simulation.
 
