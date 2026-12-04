@@ -14,7 +14,7 @@ Scalar measure types for lengths, sizes, thicknesses, and rects. Canonical unit 
 dotnet add package Novolis.Math.Measure
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

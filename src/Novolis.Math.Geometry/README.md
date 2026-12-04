@@ -14,7 +14,7 @@ Renderer-agnostic primitives, meshes, transforms, intersections, and acceleratio
 dotnet add package Novolis.Math.Geometry
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 
